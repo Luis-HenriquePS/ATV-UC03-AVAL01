@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px 50px;
+    margin: 0;
+    background-color: #000000;
+    font-family: 'Press Start 2P', monospace;
+    border: 5px solid #008300;
+    height: 100vh;
+}
+
+.opcoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.opcoes button {
+    font-size: 2em;
+    border: 3px solid #008300;
+    background-color: #000000;
+    color: #008300;
+    cursor: pointer;
+    font-family: 'Press Start 2P', monospace;
+    padding: 10px;
+}
+
+.opcoes a{
+    text-decoration: none;
+    font-size: 2em;
+    border: 3px solid #008300;
+    background-color: #000000;
+    color: #008300;
+    cursor: pointer;
+    font-family: 'Press Start 2P', monospace;
+    padding: 10px;
+}
+
+.opcoes button:hover, .opcoes a:hover {
+    background-color: #008300;
+    color: #000000;
+}
+
+.inputs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 8px solid #008300;
+    margin: 50px 0 15px 0;
+    padding: 50px 0;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    color: #008300;
+}
+
+.input-box input {
+    flex-direction: row;
+}
+
+.input-box button{
+    font-size: 1.2em;
+    color: #008300;
+    font-family: 'Press Start 2P', monospace;
+    padding: 5px 10px;
+    border: 2px solid #008300;
+    background-color: #000000;
+    cursor: pointer;
+}
+
+input[type=text] {
+    border: 2px solid #008300;
+    background-color: #000000;
+    font-family: 'Press Start 2P', monospace;
+    width: auto;
+    height: 50px;
+    color: #008300;
+}
+
+input[type=text]:focus {
+    outline: none;
+    background-color: #000000;
+}
+
+input[type=text]::placeholder {
+    background-color: #000000;
+}
+
+input[type=text]::-webkit-input-placeholder {
+    color: #008300;
+    padding: 10px 5px;
+    background-color: #000000;
+}
+
+.resposta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    width: 100%;
+    border: 8px solid #008300;
+    text-align: start;
+    color: #008300;
+    font-size: 1.5em;
+    white-space: pre-line;
+    line-height: 1.7;
+    overflow: scroll;
+}
+
+#answer {
+    max-height: 45vh;
+    padding: 30px;
+    overflow: scroll;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.blink {
+    animation: blink 1.5s steps(1, end) infinite;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

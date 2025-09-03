@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATV-UC03-TREINO2-JS</title>
+    <script src="./js/exercicios.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="opcoes">
+        <button onclick="showDisplay('contagem')">Contagem</button>
+        <button onclick="showDisplay('tabuada')">Tabuada</button>
+        <button onclick="showDisplay('inicio-e-fim')">Início e Fim</button>
+        <a href="./doom.html">DOOM</a>
+    </div>
+
+    <div class="inputs">
+        <p id="intro" style="display: block; color: #008300;">Seu input aparacerá aqui</p>
+        <div id="contagem" class="input-box" style="display: none;">
+            <h2>Contagem</h2>
+            <div>
+                <input id="input-contagem" type="text" placeholder="Insira um número">
+                <button onclick="contagem()">Confirmar</button>
+            </div>
+        </div>
+        <div id="tabuada" class="input-box" style="display: none;">
+            <h2>Tabuada</h2>
+            <div>
+                <input id="input-tabuada" type="text" placeholder="Insira um número">
+                <button onclick="tabuada()">Confirmar</button>
+            </div>
+        </div>
+        <div id="inicio-e-fim" class="input-box" style="display: none;">
+            <h2>Início e Fim</h2>
+            <div>
+                <input id="if-inicio" type="text" placeholder="Insira um início">
+                <input id="if-fim" type="text" placeholder="Insira um fim">
+                <button onclick="inicioEFim()">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="resposta">
+        <div id="answer">
+            <p id="blink" class="blink">Carregando sua resposta</p>
+        </div>
+    </div>
+</body>
+
+</html>
