@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+.doom-exit-btn {
+    position: absolute;
+    top: 15px;
+    left: 10px;
+}
+
+.doom-exit-btn a {
+    text-decoration: none;
+    color: #008300;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 1.5em;
+    border: 3px solid #008300;
+    padding: 5px;
+}
+
+.doom-exit-btn a:hover {
+    color: #1E1E1E;
+    background-color: #008300;
+}
+
+.game {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    border: 0;
+}
